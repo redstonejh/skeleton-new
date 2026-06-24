@@ -1,0 +1,11 @@
+node_modules/
+.vite/
+out/
+
+# local env and logs
+.env
+.env.*
+*.log
+
+# local machine-specific tooling config
+.claude/settings.local.json
